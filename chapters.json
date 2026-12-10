@@ -1,0 +1,72 @@
+[
+  {
+    "file": "chapters/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "chapters/intro.md",
+    "title": "Introduction · Using this companion",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/thanks.md",
+    "title": "Acknowledgments · Credit and provenance",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Getting comfortable with Lean",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · From expressions to an executable",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/i1.md",
+    "title": "I1 · Proof evidence and indexing",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Overloading and type classes",
+    "part": "Programming with effects"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Monads",
+    "part": "Programming with effects"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Structures, applicatives, and monads",
+    "part": "Programming with effects"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Monad transformer stacks",
+    "part": "Programming with effects"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Programming with Dependent Types",
+    "part": "Types and performance"
+  },
+  {
+    "file": "chapters/i2.md",
+    "title": "Interlude · Tactics, Induction, and Proofs",
+    "part": "Types and performance"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Programming, Proving, and Performance",
+    "part": "Types and performance"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Next Steps",
+    "part": "Types and performance"
+  }
+]
