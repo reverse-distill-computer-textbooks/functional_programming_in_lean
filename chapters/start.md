@@ -1,6 +1,6 @@
 # Start here
 
-Use these notes with David Thrane Christiansen’s *Functional Programming in Lean*. The sidebar follows the online book, including its interludes. The examples in the notes are independent; runnable examples are linked below.
+These notes teach David Thrane Christiansen’s *Functional Programming in Lean* on their own: each chapter explains the ideas with original Lean code, expected output, exam traps and practice problems with full solutions. The free online book remains the reference. The sidebar follows the online book, including its interludes. The examples in the notes are independent; runnable examples are linked below.
 
 ![Commands are evaluated against a local counter. A successful batch returns the final counter; a failure returns a position and error without the counter.](../images/panel.svg)
 
